@@ -1,5 +1,3 @@
-# Progression stages
-
 Here we provide a rundown of features that will be added to the SwaB client
 
 ## Phase 1
